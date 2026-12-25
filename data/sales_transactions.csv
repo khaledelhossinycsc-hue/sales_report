@@ -1,0 +1,16 @@
+transaction_id,date,customer,city,product,quantity,unit_price,status
+T001,2024-03-01,mona,cairo,Keyboard,2,450.00,paid
+T002,2024-03-01,Karim,GIZA,Mouse,1,EGP 220,Paid
+T003,2024-03-02,Salma,Alexandria,Monitor,1,3200.50,paid
+T004,2024-03-02,Omar,cairo,Keyboard,3,450.00,refunded
+T005,2024-03-03,Hana,Giza,Mouse,0,220.00,paid
+T006,2024-03-03,Youssef,Cairo,Headset,two,300.00,paid
+T007,2024-03-04,,Cairo,Mouse,2,220.00,paid
+T008,2024-03-04,Laila,Alexandria,Headset,4,300.00,pending
+T009,2024-03-05,Ahmed,giza,Monitor,2,3200.50,paid
+T010,2024-03-05,Nour,Cairo,Keyboard,1,-450.00,paid
+T011,2024-04-01,Mona,Cairo,Headset,1,300.00,paid
+T012,2024-04-01,Sara,Alexandria,Mouse,5,220.00,Cancelled
+T013,2024-04-02,Karim,Giza,Keyboard,2,450.00,paid
+T014,2024-04-02,Salma,Alexandria,Headset,1,300.00,shipped
+T003,2024-04-03,Salma,Alexandria,Monitor,1,3200.50,paid
