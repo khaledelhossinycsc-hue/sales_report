@@ -1,0 +1,31 @@
+SalesClean Report
+Rows read: 15
+Valid rows: 9
+Rejected rows: 6
+Paid transactions: 6
+Paid revenue (EGP): 11921.50
+Average paid order (EGP): 1986.92
+Largest paid order: T009 (6401.00)
+Top customer: Ahmed (6401.00)
+Distinct customers (valid): 7
+
+Valid rows by status:
+  cancelled: 1
+  paid: 6
+  pending: 1
+  refunded: 1
+
+Paid revenue by city:
+  Alexandria: 3200.50
+  Cairo: 1200.00
+  Giza: 7521.00
+
+Paid revenue by month:
+  2024-03: 10721.50
+  2024-04: 1200.00
+
+Paid revenue by product:
+  Headset: 300.00
+  Keyboard: 1800.00
+  Monitor: 9601.50
+  Mouse: 220.00

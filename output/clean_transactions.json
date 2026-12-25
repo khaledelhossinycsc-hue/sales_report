@@ -1,0 +1,101 @@
+[
+  {
+    "transaction_id": "T001",
+    "date": "2024-03-01",
+    "customer": "Mona",
+    "city": "Cairo",
+    "product": "Keyboard",
+    "quantity": 2,
+    "unit_price": 450.0,
+    "status": "paid",
+    "line_total": 900.0
+  },
+  {
+    "transaction_id": "T002",
+    "date": "2024-03-01",
+    "customer": "Karim",
+    "city": "Giza",
+    "product": "Mouse",
+    "quantity": 1,
+    "unit_price": 220.0,
+    "status": "paid",
+    "line_total": 220.0
+  },
+  {
+    "transaction_id": "T003",
+    "date": "2024-03-02",
+    "customer": "Salma",
+    "city": "Alexandria",
+    "product": "Monitor",
+    "quantity": 1,
+    "unit_price": 3200.5,
+    "status": "paid",
+    "line_total": 3200.5
+  },
+  {
+    "transaction_id": "T004",
+    "date": "2024-03-02",
+    "customer": "Omar",
+    "city": "Cairo",
+    "product": "Keyboard",
+    "quantity": 3,
+    "unit_price": 450.0,
+    "status": "refunded",
+    "line_total": 1350.0
+  },
+  {
+    "transaction_id": "T008",
+    "date": "2024-03-04",
+    "customer": "Laila",
+    "city": "Alexandria",
+    "product": "Headset",
+    "quantity": 4,
+    "unit_price": 300.0,
+    "status": "pending",
+    "line_total": 1200.0
+  },
+  {
+    "transaction_id": "T009",
+    "date": "2024-03-05",
+    "customer": "Ahmed",
+    "city": "Giza",
+    "product": "Monitor",
+    "quantity": 2,
+    "unit_price": 3200.5,
+    "status": "paid",
+    "line_total": 6401.0
+  },
+  {
+    "transaction_id": "T011",
+    "date": "2024-04-01",
+    "customer": "Mona",
+    "city": "Cairo",
+    "product": "Headset",
+    "quantity": 1,
+    "unit_price": 300.0,
+    "status": "paid",
+    "line_total": 300.0
+  },
+  {
+    "transaction_id": "T012",
+    "date": "2024-04-01",
+    "customer": "Sara",
+    "city": "Alexandria",
+    "product": "Mouse",
+    "quantity": 5,
+    "unit_price": 220.0,
+    "status": "cancelled",
+    "line_total": 1100.0
+  },
+  {
+    "transaction_id": "T013",
+    "date": "2024-04-02",
+    "customer": "Karim",
+    "city": "Giza",
+    "product": "Keyboard",
+    "quantity": 2,
+    "unit_price": 450.0,
+    "status": "paid",
+    "line_total": 900.0
+  }
+]
